@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFFFFF;
+    font-family: "Montserrat", sans-serif;
+    width: 100%;
+}
+
+.menu {
+    margin: 60px 0 100px 76px;
+    font-size: 24px;
+    line-height: 29px;
+    text-transform: uppercase;
+    cursor: pointer;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #7a7a7a;
+    font-weight: 600;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    
+}
+
+.log-in {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 29px;
+    background-color: #665AE1;
+    color: #FFFFFF;
+    border-radius: 20.5px;
+    cursor: pointer;
+    width: 130px;
+    padding: 7px;
+    text-align: center;
+    text-transform: uppercase;
+    border: none;
+    
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 76px;
+    height: auto;
+}
+
+.titulo {
+    color: #515151;
+    font-weight: 900;
+    font-size: 100px;
+    line-height: 122px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.subtitulo {
+    color: #515151;
+    font-weight: 500;
+    font-size: 55px;
+    line-height: 70px;
+    margin-top: auto;
+}
+
+.descricao {
+    color: #848484;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 29px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    width: auto;
+}
+
+.imagem {
+    width: 568px;
+    height: 500px;
+    margin: 110px;
+    margin-left: 0;
+}
+
+.explore {
+    color: black;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 29px;
+    background-color: #ADFF00;
+    padding: 4px;
+    border-radius: 50px;
+    cursor: pointer;
+    width: 239px;
+    height: 64px;
+    text-transform: uppercase;
+    border: none;
+    margin-top: 15px;
+}
+
+footer {
+    background-color: #665AE1;
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 29px;
+    padding: 20px;
+    margin-top: 100px; /* Adiciona um espaço entre o conteúdo principal e o rodapé */
+    text-align: center;
+    width: 100%;
+    
+}
+
+@media screen and (max-width: 900px) {
+
+    .menu {
+        display: none;
+    }
+
+    .conteiner {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 10px 20px; /* Adiciona um respiro nas laterais e no topo */
+    }
+
+    .descricao {
+        display: none;
+    }
+
+    .imagem {
+        margin: 0 0 10px 0; /* Remove aquela margem de 149px e deixa apenas um espaço embaixo */
+        width: 100%;
+        max-width: 350px;   /* Ajuste esse valor para controlar o tamanho da ilustração */
+    }
+
+    .imagem img {
+        width: 100%;        /* Garante que a imagem ocupe todo o espaço da div */
+        height: auto;
+        margin-top: 149px;
+    }
+
+    .titulo {
+        width: 100%;
+        height: auto;
+        font-size: 50px;
+        line-height: 100%;
+        
+    }
+
+    .subtitulo {
+        font-size: 30px;
+        line-height: 100%;
+        margin-top: 7px;
+    }
+
+    .explore {
+        margin-top: 16px;
+        text-align: center;
+    }
+
+    footer {
+        font-size: 8px;
+        text-align: center;
+    }
+}
+    
