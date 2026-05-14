@@ -50,6 +50,14 @@ body {
     
 }
 
+.log-in:hover {
+    background-color: #5d54c0;
+}
+
+.log-in:active {
+    background-color: #515151;
+}
+
 main {
     display: flex;
     align-items: center;
@@ -61,7 +69,7 @@ main {
 .titulo {
     color: #515151;
     font-weight: 900;
-    font-size: 100px;
+    font-size: 90px;
     line-height: 122px;
     display: flex;
     flex-direction: column;
@@ -71,7 +79,7 @@ main {
 .subtitulo {
     color: #515151;
     font-weight: 500;
-    font-size: 55px;
+    font-size: 50px;
     line-height: 70px;
     margin-top: auto;
 }
@@ -99,14 +107,22 @@ main {
     font-weight: 700;
     line-height: 29px;
     background-color: #ADFF00;
-    padding: 4px;
+    padding: 0.5rem;
     border-radius: 50px;
     cursor: pointer;
-    width: 239px;
+    width: 230px;
     height: 64px;
     text-transform: uppercase;
     border: none;
     margin-top: 15px;
+}
+
+.explore:hover {
+    background-color: #b4f13a;
+}
+
+.explore:active {
+    background-color: #d1fd78;
 }
 
 footer {
